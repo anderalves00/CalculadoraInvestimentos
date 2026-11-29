@@ -20,3 +20,4 @@
 
 ## Talvez
 - [ ] <ideia não decidida; sai daqui só quando virar compromisso>
+- [ ] [2026-11-28, baixa] Página com dado restrito no Pages? Cifrar e conferir histórico — padrao-html § Publicação
