@@ -15,11 +15,6 @@ Banco Central. Publicada em https://anderalves00.github.io/CalculadoraInvestimen
 - `tests/` — testes (`npm test`). Rodar local: `python servir.py` → http://localhost:8000.
 - `docs/superpowers/` — spec e plano; `.claude/docs/` — referência analisada (comparador do Sardinha).
 
-## Ferramentas
-Sempre: nenhuma externa (`npm test`, `python servir.py`). Em sessões de interface: `frontend-design` e
-`impeccable`; Playwright CLI para ver a página no navegador. Nunca: MCP (site estático, sem banco).
-Catálogo: `configuracao/docs/ferramentas/ativacao.md`.
-
 ## Regras deste projeto
 - **Repositório público e site no ar:** todo push na `main` atualiza o site via GitHub Pages. Nada de dado
   pessoal ou de carteira real no repositório.
